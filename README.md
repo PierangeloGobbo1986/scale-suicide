@@ -2,7 +2,7 @@
 
 A practice tool for scales and arpeggios in all 12 keys. Inspired by the basketball conditioning drill of the same name: sprint through the 12 keys, survive. It runs a precise Web Audio metronome, times each session, scores it against your Personal Best and keeps a cumulative Excel log. No install, no server. On iPhone it works as a home-screen app.
 
-**Current version: 2.2.1** (shown at the top right of the app)
+**Current version: 2.2.2** (shown at the top right of the app)
 
 ## How a session works
 
@@ -107,7 +107,8 @@ Chromatic Jazz climbs chromatically and reaches the 4th and the octave through t
 |---|---|
 | `index.html` | The app |
 | `apple-touch-icon.png` | iOS home-screen icon (180×180) |
-| `icon-512.png` | PWA icon (512×512) |
+| `icon-512.png` | PWA icon (512×512), also used as browser favicon |
+| `favicon-32.png` | Browser favicon (32×32) |
 | `manifest.json` | PWA manifest |
 
 ## Tech
@@ -115,6 +116,10 @@ Chromatic Jazz climbs chromatically and reaches the 4th and the octave through t
 Single HTML file, vanilla JavaScript, no build step. Web Audio look-ahead scheduler with pre-synthesized clicks, Screen Wake Lock, ExcelJS loaded from a CDN when saving, localStorage for history.
 
 ## Version history
+
+**2.2.2** (December 2026)
+- New app icon (basketball with music note).
+- Favicon for desktop browsers (tab and bookmarks).
 
 **2.2.1** (November 2026)
 - Next note sits under Random note, sharing its colour and width, like Cr.5ths and Cr.4ths.
